@@ -452,7 +452,7 @@ function LeadPopup({ open, onClose, onSubmit }) {
       <div className="popup" onClick={(e) => e.stopPropagation()} role="dialog" aria-modal="true">
         <button className="popup-close" onClick={onClose} aria-label="fechar">×</button>
         <div className="popup-img">
-          <img src="assets/peca-10.jpg" alt="" />
+          <img src="assets/peca-13.jpg" alt="" />
           <div className="popup-stamp"><span>acesso</span><span>antecipado</span></div>
         </div>
         <div className="popup-body">
